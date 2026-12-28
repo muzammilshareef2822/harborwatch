@@ -1,0 +1,30 @@
+{
+  "model": "lightgbm_baseline",
+  "features": [
+    "amount",
+    "hour",
+    "day_of_week",
+    "category",
+    "city_pop",
+    "distance_km"
+  ],
+  "pr_auc": 0.779,
+  "roc_auc": 0.9953,
+  "budgets": [
+    {
+      "alerts_per_day": 20,
+      "recall": 0.766728624535316,
+      "precision": 0.4252577319587629
+    },
+    {
+      "alerts_per_day": 50,
+      "recall": 0.9307620817843866,
+      "precision": 0.20649484536082474
+    },
+    {
+      "alerts_per_day": 100,
+      "recall": 0.970724907063197,
+      "precision": 0.10768041237113402
+    }
+  ]
+}
