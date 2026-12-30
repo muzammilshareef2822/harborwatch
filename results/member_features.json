@@ -1,0 +1,40 @@
+{
+  "model": "lightgbm_member_features",
+  "features": [
+    "amount",
+    "hour",
+    "day_of_week",
+    "category",
+    "city_pop",
+    "distance_km",
+    "prior_txns",
+    "member_avg_amount",
+    "amount_vs_usual",
+    "amount_zscore",
+    "member_night_share",
+    "secs_since_last",
+    "txns_last_24h",
+    "amount_last_24h",
+    "category_share",
+    "prior_txns_at_merchant"
+  ],
+  "pr_auc": 0.9151,
+  "roc_auc": 0.9927,
+  "budgets": [
+    {
+      "alerts_per_day": 20,
+      "recall": 0.8698884758364313,
+      "precision": 0.4824742268041237
+    },
+    {
+      "alerts_per_day": 50,
+      "recall": 0.9721189591078067,
+      "precision": 0.2156701030927835
+    },
+    {
+      "alerts_per_day": 100,
+      "recall": 0.9814126394052045,
+      "precision": 0.1088659793814433
+    }
+  ]
+}
